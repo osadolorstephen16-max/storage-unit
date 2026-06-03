@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Material Sold - Warehouse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Material Sold</h1>
+      <p>Review the quantities sold from the warehouse inventory.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="main-nav">
+      <a href="index.html">Dashboard</a>
+      <a href="sold.html" class="active">Material Sold</a>
+      <a href="remaining.html">Material Remaining</a>
+    </nav>
+
+    <section>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Type</th>
+            <th>Sold (kg)</th>
+          </tr>
+        </thead>
+        <tbody id="sold-table"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warehouse Polythene Storage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Polythene Warehouse Storage</h1>
+      <p>Track material sold and material remaining for polythene bag production.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="main-nav">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="sold.html">Material Sold</a>
+      <a href="remaining.html">Material Remaining</a>
+    </nav>
+
+    <section class="dashboard">
+      <h2>Warehouse Overview</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Total Raw Material</h3>
+          <p id="total-material">0 Bags</p>
+        </div>
+        <div class="card">
+          <h3>Sold</h3>
+          <p id="sold-material">0 Bags</p>
+        </div>
+        <div class="card">
+          <h3>Remaining</h3>
+          <p id="remaining-material">0 Bags</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+  <h2>Add Material</h2>
+
+  <form id="inventory-form">
+    <input type="text" id="item" placeholder="Item Name" required>
+    <input type="text" id="type" placeholder="Type" required>
+    <input type="number" id="total" placeholder="Total Bags" required>
+    <input type="number" id="sold" placeholder="Sold Bags" required>
+
+    <button type="submit">Add Material</button>
+  </form>
+
+  <button id="clear-data">Clear All Data</button>
+</section>
+
+
+    <section class="inventory-list">
+      <h2>Material Items</h2>
+      <table>
+       <thead>
+  <tr>
+    <th>Item</th>
+    <th>Type</th>
+    <th>Available (Bags)</th>
+    <th>Sold (Bags)</th>
+    <th>Actions</th>
+  </tr>
+</thead>
+        <tbody id="inventory-table"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
